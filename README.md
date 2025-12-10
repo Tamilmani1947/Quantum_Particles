@@ -26,4 +26,4 @@ A 3D interactive particle simulation built using Three.js. This project features
 
 ## **Live Demo**
 
-*(Once you enable GitHub Pages, paste your link here, e.g., https://www.google.com/search?q=https://yourusername.github.io/repo-name/)*
+*(https://tamilmani1947.github.io/Quantum_Particles/)*
